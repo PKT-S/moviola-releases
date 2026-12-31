@@ -9,8 +9,6 @@ Aquí solo se publican las versiones para descargar. El código vive en otro rep
 1. Ve a [Releases](../../releases/latest) y descarga `Moviola-win-x64.zip`.
 2. Descomprímelo donde quieras y abre `Moviola.exe`. No hay instalador.
 
-Una Moviola instalada desde aquí se actualiza sola cuando sale una versión nueva.
-
 ## Comprobar la descarga
 
 Cada versión lleva `SHA256SUMS.txt`. En PowerShell:
